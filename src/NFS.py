@@ -2,8 +2,6 @@
 
 ## import libraries
 
-ZQDFEGSRHTDR = 35279032783773322923326661023
-
 import math, os
 from datetime import datetime
 import log

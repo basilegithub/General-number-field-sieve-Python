@@ -26,7 +26,7 @@ def create_solution(pairs, null_space, n, len_primes, primes, f_x, m0, m1, inert
         f_norm += x*x*tmp
         tmp *= leading
     f_norm = int(math.sqrt(f_norm))+1
-    fd = int(pow(len(f_x)-1,1.5))+1
+    fd = int(pow(len(f_x)-1, 1.5))+1
     S = 0
     
     x = f_prime_eval
@@ -97,7 +97,7 @@ def create_solution_couveignes(pairs, null_space, n, len_primes, primes, f_x, f_
         
     #goal = 2*max([abs(c) for c in coeffs])
         
-    fd = int(pow(d,1.5))+1
+    fd = int(pow(d, 1.5))+1
     coeff_bound = [fd*pow(f_norm, d-i)*pow(2*u*f_norm, S>>1) for i in range(len(f_x)-1)]
     
     goal = max(coeff_bound)
