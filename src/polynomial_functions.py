@@ -121,7 +121,7 @@ def find_roots_poly(f, p):
     if g[-1] == 0:
         r.append(0)
         del g[-1]
-    return r+roots(g, p)
+    return r + roots(g, p)
     
 def roots(g, p):
     if len(g) == 1: return []

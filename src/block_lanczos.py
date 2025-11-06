@@ -33,7 +33,7 @@ def block(T, N):
         else:
             for k in range(j, N):
                 if (M[k] >> N - j - 1)&1 != 0:
-                    M[k] ,M[j] = M[j], M[k]
+                    M[k], M[j] = M[j], M[k]
                     break
                 
             if (M[j] >> N - j - 1)&1 == 0:
@@ -110,7 +110,7 @@ def block_lanczos(B, nb_relations, BLOCK_SIZE, LOG_PATH):
             solutions.append(Z[i])
 
     if len(solutions) == 0:
-        solutions = block_lanczos(B,nb_relations,BLOCK_SIZE<<1,LOG_PATH)
+        solutions = block_lanczos(B, nb_relations, BLOCK_SIZE<<1, LOG_PATH)
 
     return solutions
     

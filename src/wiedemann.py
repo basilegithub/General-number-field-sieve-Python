@@ -107,6 +107,7 @@ def wiedemann(A, n, BLOCK_SIZE, mini_poly_estim):
         # We will find the generator for each scalar sequence, and compute the lcm of generator and current estimate of minimal polynomial
         tmp2 = block
         sequence = [0]*BLOCK_SIZE
+        
         for i in range(2*n-1):
             tmp = sparse_dot_prod(lbd, tmp2)
             for j in range(BLOCK_SIZE):
